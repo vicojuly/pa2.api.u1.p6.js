@@ -2,16 +2,13 @@ package uce.edu.pa2.api.bodega;
 
 public class Pedido {
 
-    
     private String cliente;
     private String producto;
     private double total;
     private String correo;
-
     
     public Pedido() {
     }
-
     
     public Pedido(String cliente, String producto, double total, String correo) {
         this.cliente = cliente;
@@ -19,7 +16,6 @@ public class Pedido {
         this.total = total;
         this.correo = correo;
     }
-
 
     public String getCliente() {
         return cliente;

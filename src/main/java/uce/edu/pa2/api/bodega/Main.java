@@ -4,34 +4,40 @@ import io.quarkus.runtime.Quarkus;
 import io.quarkus.runtime.QuarkusApplication;
 import io.quarkus.runtime.annotations.QuarkusMain;
 import jakarta.inject.Inject;
-
+import uce.edu.pa2.api.facturador.Factura;
+import uce.edu.pa2.api.facturador.FacturaService;
 
 @QuarkusMain
 public class Main {
 
     public static void main(String[] args) {
-        
+
         Quarkus.run(App.class, args);
 
-    
     }
 
-    public static class App implements QuarkusApplication{
+    public static class App implements QuarkusApplication {
 
         @Inject
         private PedidoService pedidoService;
 
-        @Override
-        public int run(String... args){
+        @Inject
+        private FacturaService facturaService;
 
-            Pedido pedido = new Pedido("Dayerlin Aguilar",
-                "Coca Cola", 1200, "dgdac.7@gmail.com");
+        @Override
+        public int run(String... args) {
+
+            Pedido pedido = new Pedido("Pepe Pepin",
+                    "Sprite", 12, "vic@gmail.com");
 
             this.pedidoService.registrar(pedido);
+
+            Factura factura = new Factura("Julia", "Soto", "1234567890", 500);
+
+            this.facturaService.registrar(factura);
 
             return 0;
 
         }
     }
-
 }
