@@ -6,11 +6,35 @@ import jakarta.inject.Inject;
 @ApplicationScoped
 public class PedidoService {
 
-    @Inject
+     /* 
+     //inyección por constructor 
     private NotificadorMail notificadorMail;
 
-    public void registrar(Pedido pedido) {
+   
+     @Inject
+    public PedidoService(NotificadorMail notificadorMail) {
+        this.notificadorMail = notificadorMail;
+    } 
 
+    //inyeccion por atributo
+    @Inject
+    private NotificadorMail notificadorMail;
+    
+
+    //inyeccion por metodo
+    private NotificadorMail notificadorMail;
+
+    @Inject
+    public void setNotificador(NotificadorMail notificadorMail) {
+        this.notificadorMail = notificadorMail;
+    }
+    */
+    
+    //inyectar dependencias con selector
+    @Inject
+    private NotificadorSelector selector;
+
+    public void registrar(Pedido pedido) {
 
         System.out.println("Registrando pedido");
         System.out.println("Cliente: " + pedido.getCliente());
@@ -21,8 +45,8 @@ public class PedidoService {
         //NotificadorMail n1 = new NotificadorMail(); sin DI
 
         //Con DI por el contenedor
-        notificadorMail.enviar(pedido.getCorreo(), "Se ha creado un pedido para ser atendido");
-
+        Notificador notificador = this.selector.seleccionar(pedido.getTotal());
+        notificador.enviar(pedido.getDestino(), "Se ha enviado la notificación");
     }
 
 }

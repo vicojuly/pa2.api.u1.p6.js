@@ -28,16 +28,16 @@ public class Main {
         public int run(String... args) {
 
             Pedido pedido = new Pedido("Pepe Pepin",
-                    "Sprite", 12, "vic@gmail.com");
+                    "Sprite", 1, "vic@gmail.com");
 
             this.pedidoService.registrar(pedido);
 
+
+            /* 
             Factura factura = new Factura("Julia", "Soto", "1234567890", 500);
-
             this.facturaService.registrar(factura);
-
-            return 0;
-
+            */
+           return 0; 
         }
     }
 }
