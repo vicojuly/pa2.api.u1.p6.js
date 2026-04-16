@@ -34,6 +34,7 @@ public class PedidoService {
     @Inject
     private NotificadorSelector selector;
 
+
     public void registrar(Pedido pedido) {
 
         System.out.println("Registrando pedido");

@@ -12,10 +12,17 @@ public class NotificadorSelector {
     @Inject
     private NotificadorSMS sms;
 
+    @Inject
+    private NotificadorWpp wpp;
+
     public Notificador seleccionar(double total) {
         if (total >= 100) {
             return mail;
-        } else {
+            //menor a 50 se envia por wpp
+
+        } if (total <50) {
+            return wpp;
+        }else {
             return sms;
         }
 
