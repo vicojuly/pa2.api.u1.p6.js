@@ -30,12 +30,17 @@ public class PedidoService {
     }
     */
     
-    //inyectar dependencias con selector
+    //inyectar dependencias con selector (lógica de negocio)
     @Inject
     private NotificadorSelector selector;
 
+    private PagoStrategy pago;
 
-    public void registrar(Pedido pedido) {
+    @Inject
+    private ComprobanteSelector comprobanteSelector;
+
+    //como atributo para que la clase main decida que pago usar
+    public void registrar(Pedido pedido, PagoStrategy pago) {
 
         System.out.println("Registrando pedido");
         System.out.println("Cliente: " + pedido.getCliente());
@@ -43,11 +48,17 @@ public class PedidoService {
         System.out.println("Total: " + pedido.getTotal());
         System.out.println("Guardando en la base de datos");
 
-        //NotificadorMail n1 = new NotificadorMail(); sin DI
+        pago.realizar(pedido.getTotal());
 
+        //NotificadorMail n1 = new NotificadorMail(); sin DI
+        
         //Con DI por el contenedor
         Notificador notificador = this.selector.seleccionar(pedido.getTotal());
         notificador.enviar(pedido.getDestino(), "Se ha enviado la notificación");
+        
+        ComprobanteStrategy comprobante = this.comprobanteSelector.seleccionar(pedido.getDestino());
+        comprobante.generar("Pedido: " + pedido.getProducto() + " Total: " + pedido.getTotal() + "\nSe envía a: " + pedido.getDestino());
+    
     }
 
 }

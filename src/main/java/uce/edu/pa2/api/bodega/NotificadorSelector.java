@@ -19,7 +19,6 @@ public class NotificadorSelector {
         if (total >= 100) {
             return mail;
             //menor a 50 se envia por wpp
-
         } if (total <50) {
             return wpp;
         }else {
