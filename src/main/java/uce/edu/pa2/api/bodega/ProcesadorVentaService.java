@@ -2,18 +2,22 @@ package uce.edu.pa2.api.bodega;
 
 import jakarta.enterprise.context.ApplicationScoped;
 import jakarta.inject.Inject;
+import jakarta.inject.Singleton;
 
 @ApplicationScoped
 public class ProcesadorVentaService {
 
-    // recibe/procesa ventas (no guarda estados) BEAN DE NOGOCIO
-    @Inject
+    // recibe/procesa ventas (no guarda estados) BEAN DE NEGOCIO
+    @Inject 
+    //aqui como inyecto trakingVenta, se crea un objeto
     private TrackingVenta trackingVenta;
 
     @Inject
     private EstadisticasVentasGlobales estadisticasVentasGlobales;
 
     public void procesar(Venta venta) {
+
+        //this.trackingVenta.reiniciar();
 
         this.trackingVenta.iniciar();
         // iniciar venta
