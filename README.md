@@ -80,6 +80,6 @@ MatrizTranformacion3D: Objeto creado temporalmente para calcular rotación, tras
 SimuladorRefinamientoArmas: Crea una sesión temporal donde el usuario probará combinaciones diferentes de refinamiento antes de guardar el estado.
 EvaluacionProficiencia: Objeto que rastrea el puntaje, errores gramaticales y tiempo transcurrido en un examen.
 ConfiguracionesCielo: Instancia que guarda las configuraciones como ISO, apertura y velociodad de obturación para una foto en específico.
-SesionPracticaSolo: Objeto que carga una pista de solo de guitara, que contiene la velocidad de reproducción y el punto de pausa.
-EstadoRotacionInteractiva: Una instancia que rastea si un modelo 3D específico está siendo rotado o tocado en ese milisegundo.
+SesionPracticaSolo: Objeto que carga una pista de solo de guitara, que contiene la velocidad de reproducción
+EstadoRotacionInteractiva: Una instancia que rastea si un modelo 3D específico está siendo rotado o tocado en ese milisegundo
 
