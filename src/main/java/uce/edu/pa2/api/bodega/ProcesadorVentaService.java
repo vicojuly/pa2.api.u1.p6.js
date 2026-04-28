@@ -2,14 +2,13 @@ package uce.edu.pa2.api.bodega;
 
 import jakarta.enterprise.context.ApplicationScoped;
 import jakarta.inject.Inject;
-import jakarta.inject.Singleton;
 
 @ApplicationScoped
 public class ProcesadorVentaService {
 
     // recibe/procesa ventas (no guarda estados) BEAN DE NEGOCIO
-    @Inject 
-    //aqui como inyecto trakingVenta, se crea un objeto
+    // aqui como inyecto trakingVenta, se crea un objeto
+    @Inject
     private TrackingVenta trackingVenta;
 
     @Inject
@@ -17,7 +16,7 @@ public class ProcesadorVentaService {
 
     public void procesar(Venta venta) {
 
-        //this.trackingVenta.reiniciar();
+        // this.trackingVenta.reiniciar();
 
         this.trackingVenta.iniciar();
         // iniciar venta
@@ -29,7 +28,7 @@ public class ProcesadorVentaService {
         try {
             Thread.sleep(100); // Simula un retraso de 1 segundo
         } catch (Exception e) {
-          System.out.println(e.getMessage());
+            System.out.println(e.getMessage());
         }
 
         this.trackingVenta.finalizar();

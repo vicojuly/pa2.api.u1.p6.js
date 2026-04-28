@@ -1,4 +1,4 @@
-package uce.edu.pa2.api.bodega;
+package uce.edu.pa2.api.ambitos;
 
 import jakarta.enterprise.context.ApplicationScoped;
 import jakarta.inject.Inject;
@@ -9,8 +9,6 @@ public class ClaseIntermedia {
     @Inject
     private AmbitoAplicacion ambitoAplicacion;
 
-    @Inject
-    private AmbitoRequest ambitoRequest;
 
     @Inject
     private AmbitoInject ambitoInject;

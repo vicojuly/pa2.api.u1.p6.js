@@ -1,10 +1,13 @@
-package uce.edu.pa2.api.bodega;
+package uce.edu.pa2.api.procesador;
 
 import jakarta.enterprise.context.ApplicationScoped;
 import jakarta.inject.Inject;
+import uce.edu.pa2.api.bodega.EstadisticasVentasGlobales;
+import uce.edu.pa2.api.bodega.TrackingVenta;
+import uce.edu.pa2.api.bodega.Venta;
 
 @ApplicationScoped
-public class ProcesadorVentaEnLineaService {
+public class ProcesadorVentaService1 {
 
     // recibe/procesa ventas (no guarda estados) BEAN DE NOGOCIO
     @Inject 
@@ -18,7 +21,7 @@ public class ProcesadorVentaEnLineaService {
 
         this.trackingVenta.iniciar();
         // iniciar venta
-        System.out.println("Procesando venta en linea: ");
+        System.out.println("Procesando venta: ");
         // consultar el stock del item
         // consultar en base de datos
         // finalizar venta

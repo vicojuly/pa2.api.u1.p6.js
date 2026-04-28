@@ -3,7 +3,7 @@ package uce.edu.pa2.api.bodega;
 import jakarta.enterprise.context.ApplicationScoped;
 import jakarta.enterprise.context.Dependent;
 
-@Dependent
+@ApplicationScoped
 public class TrackingVenta {
 //tracking por pedido
     private long tiempoFinal = 0;

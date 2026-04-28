@@ -1,7 +1,6 @@
-package uce.edu.pa2.api.bodega;
+package uce.edu.pa2.api.ambitos;
 
 import jakarta.enterprise.context.RequestScoped;
-import jakarta.enterprise.context.control.ActivateRequestContext;
 
 @RequestScoped
 public class AmbitoRequest {

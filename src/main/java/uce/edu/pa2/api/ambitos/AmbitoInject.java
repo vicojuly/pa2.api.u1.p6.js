@@ -1,7 +1,7 @@
-package uce.edu.pa2.api.bodega;
+package uce.edu.pa2.api.ambitos;
 
 import jakarta.enterprise.context.Dependent;
-import jakarta.inject.Inject;
+
 
 @Dependent
 public class AmbitoInject {
