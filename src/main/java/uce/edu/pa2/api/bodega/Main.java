@@ -25,8 +25,8 @@ public class Main {
 
             Venta venta1 = new Venta("Julia Vic", 70);
             this.procesadorVentaService.procesar(venta1);
-            this.procesadorVentaService.reProcesar(venta1);
-            this.inventario.registrarInventario();
+            //this.procesadorVentaService.reProcesar(venta1);
+            //this.inventario.registrarInventario();
             
             return 0;
         } 

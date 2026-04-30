@@ -11,7 +11,9 @@ public class ProcesadorVentaServiceTiempo {
     private EstadisticasVentasGlobales estadisticasVentasGlobales;  
 
     @MedirTiempo
+    @Log
     public void procesar(Venta venta) {
+        //System.out.println("Entró al metodo con los siguientes valores: "+ venta.getCliente());
 
         System.out.println("Procesando pedido...");
         try{
@@ -21,7 +23,8 @@ public class ProcesadorVentaServiceTiempo {
         }
 
         this.estadisticasVentasGlobales.registrarVenta(venta.getTotal());
-        System.out.println("fin");
+        System.out.println("Fin de la venta");
+        //this.reProcesar(venta);
     }
 
     @MedirTiempo
