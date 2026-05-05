@@ -1,9 +1,10 @@
-package uce.edu.pa2.api.bodega;
+package uce.edu.pa2.api.interceptores;
 
 import jakarta.annotation.Priority;
 import jakarta.interceptor.AroundInvoke;
 import jakarta.interceptor.Interceptor;
 import jakarta.interceptor.InvocationContext;
+import uce.edu.pa2.api.procesador.Venta;
 
 
 @MedirTiempo //vincula la clase con la clase de la anotación 

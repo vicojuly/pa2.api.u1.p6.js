@@ -1,6 +1,7 @@
-package uce.edu.pa2.api.bodega;
+package uce.edu.pa2.api.procesador;
 
 import jakarta.enterprise.context.ApplicationScoped;
+import uce.edu.pa2.api.interceptores.MedirTiempo;
 
 @ApplicationScoped
 public class InventarioService {

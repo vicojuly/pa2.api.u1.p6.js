@@ -1,4 +1,4 @@
-package uce.edu.pa2.api.bodega;
+package uce.edu.pa2.api.comprobantes;
 
 import jakarta.enterprise.context.ApplicationScoped;
 

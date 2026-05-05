@@ -2,9 +2,6 @@ package uce.edu.pa2.api.procesador;
 
 import jakarta.enterprise.context.ApplicationScoped;
 import jakarta.inject.Inject;
-import uce.edu.pa2.api.bodega.EstadisticasVentasGlobales;
-import uce.edu.pa2.api.bodega.TrackingVenta;
-import uce.edu.pa2.api.bodega.Venta;
 
 @ApplicationScoped
 public class ProcesadorVentaService1 {

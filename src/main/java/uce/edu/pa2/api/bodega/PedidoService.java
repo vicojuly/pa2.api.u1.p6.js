@@ -2,8 +2,11 @@ package uce.edu.pa2.api.bodega;
 
 import jakarta.enterprise.context.ApplicationScoped;
 import jakarta.inject.Inject;
+import uce.edu.pa2.api.comprobantes.ComprobanteSelector;
+import uce.edu.pa2.api.comprobantes.ComprobanteStrategy;
 import uce.edu.pa2.api.notificador.Notificador;
 import uce.edu.pa2.api.notificador.NotificadorSelector;
+import uce.edu.pa2.api.pago.PagoStrategy;
 
 @ApplicationScoped
 public class PedidoService {
