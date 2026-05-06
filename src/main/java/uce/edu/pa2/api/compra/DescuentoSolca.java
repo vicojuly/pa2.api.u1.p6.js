@@ -7,7 +7,7 @@ public class DescuentoSolca implements Descuento {
 
     @Override
     public double aplicar(double valor) {
-        System.out.println("Aplicando SOLCA");
+        System.out.println("Aplicando descuento SOLCA: 30%");
         double valorADescontar = valor * 0.20;
         return valor - valorADescontar; 
     }

@@ -22,7 +22,9 @@ public class Main {
         @Override
         public int run(String... args) {
 
+            System.out.println("La compra a realizar es: ");
             Compra compra = new Compra("Pepito Perez", 100.0);
+                    System.out.println("Nombre: " +compra.getCliente() + "\nSubtotal: "+ compra.getSubtotal());
             this.compraService.procesar(compra);
 
             
