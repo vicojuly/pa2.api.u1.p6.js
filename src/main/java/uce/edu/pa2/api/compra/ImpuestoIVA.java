@@ -8,8 +8,8 @@ public class ImpuestoIVA implements Impuesto{
     @Override
     public double aplicar(double valor) {
         System.out.println("Aplicando impuesto IVA: 15%");
-        double valorADescontar = valor*0.15;
-        return valor - valorADescontar;
+        double valorAAumentar = valor*0.15;
+        return valor + valorAAumentar;
     }
 
 }
